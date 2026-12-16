@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puntada Perfecta - Máquinas de Coser</title>
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Puntada Perfecta</h1>
+        <p>Venta y asesoría en máquinas de coser domésticas e industriales</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <h2>Encuentra la máquina ideal para tus proyectos</h2>
+        <p>Calidad, garantía y servicio técnico especializado.</p>
+        <a href="#catalogo" class="boton">Ver Catálogo</a>
+    </section>
+
+    <section id="catalogo" class="contenedor">
+        <h2>Nuestras Máquinas</h2>
+        <div class="productos">
+
+            <div class="tarjeta">
+                <img src="https://via.placeholder.com/280x180?text=Maquina+Domestica" alt="Máquina Doméstica Básica">
+                <h3>Doméstica Clásica 1200</h3>
+                <p>Ideal para principiantes y arreglos en casa. 12 puntadas incorporadas.</p>
+                <p class="precio">$180</p>
+                <button class="boton btn-consultar" data-producto="Doméstica Clásica 1200">Consultar</button>
+            </div>
+
+            <div class="tarjeta">
+                <img src="https://via.placeholder.com/280x180?text=Maquina+Semi-Industrial" alt="Máquina Semi-Industrial">
+                <h3>Semi-Industrial Pro</h3>
+                <p>Motor reforzado para telas gruesas como jean y lona. Alta velocidad.</p>
+                <p class="precio">$350</p>
+                <button class="boton btn-consultar" data-producto="Semi-Industrial Pro">Consultar</button>
+            </div>
+
+            <div class="tarjeta">
+                <img src="https://via.placeholder.com/280x180?text=Remalladora+Overlock" alt="Remalladora Overlock">
+                <h3>Remalladora Overlock 4H</h3>
+                <p>Acabados profesionales en ropa deportiva y tejido de punto.</p>
+                <p class="precio">$420</p>
+                <button class="boton btn-consultar" data-producto="Remalladora Overlock 4H">Consultar</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="nosotros" class="contenedor">
+        <h2>Sobre Nosotros</h2>
+        <p class="texto-centrado">
+            Somos una empresa con más de 10 años equipando talleres y hogares.
+            Ofrecemos garantía directa, repuestos originales y capacitación gratuita con cada compra.
+        </p>
+    </section>
+
+    <section id="contacto" class="contenedor">
+        <h2>Contáctanos</h2>
+        <form id="formulario-contacto" class="contacto">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" placeholder="Tu nombre" required>
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" placeholder="tu@correo.com" required>
+
+            <label for="mensaje">¿Qué máquina te interesa?</label>
+            <textarea id="mensaje" rows="4" placeholder="Escribe tu consulta aquí..."></textarea>
+
+            <button type="submit" class="boton boton-completo">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Puntada Perfecta. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
